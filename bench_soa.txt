@@ -1,0 +1,136 @@
+goos: linux
+goarch: amd64
+pkg: github.com/thales-maciel/data-oriented-design/layout/soa
+cpu: 13th Gen Intel(R) Core(TM) i9-13900KF
+BenchmarkProcess-32    	     930	   1209168 ns/op	18194.33 MB/s
+--- BENCH: BenchmarkProcess-32
+    soa_test.go:77: Hot columns elem sizes: ts=8B user=8B lat=4B svc=2B
+    soa_test.go:78: Error stream elem sizes: errIdx=4B errPayload=24B
+    soa_test.go:80: Hot columns backing arrays:
+    soa_test.go:81:   TsUnixNanos:   1000000 elems => 8000000 bytes
+    soa_test.go:82:   UserID:        1000000 elems => 8000000 bytes
+    soa_test.go:83:   LatencyMicros: 1000000 elems => 4000000 bytes
+    soa_test.go:84:   ServiceID:     1000000 elems => 2000000 bytes
+    soa_test.go:85:   HOT TOTAL:     22000000 bytes
+    soa_test.go:87: Error stream backing arrays:
+    soa_test.go:88:   errIdx:        1000 elems => 4000 bytes
+	... [output truncated]
+BenchmarkProcess-32    	     967	   1207732 ns/op	18215.97 MB/s
+--- BENCH: BenchmarkProcess-32
+    soa_test.go:77: Hot columns elem sizes: ts=8B user=8B lat=4B svc=2B
+    soa_test.go:78: Error stream elem sizes: errIdx=4B errPayload=24B
+    soa_test.go:80: Hot columns backing arrays:
+    soa_test.go:81:   TsUnixNanos:   1000000 elems => 8000000 bytes
+    soa_test.go:82:   UserID:        1000000 elems => 8000000 bytes
+    soa_test.go:83:   LatencyMicros: 1000000 elems => 4000000 bytes
+    soa_test.go:84:   ServiceID:     1000000 elems => 2000000 bytes
+    soa_test.go:85:   HOT TOTAL:     22000000 bytes
+    soa_test.go:87: Error stream backing arrays:
+    soa_test.go:88:   errIdx:        1000 elems => 4000 bytes
+	... [output truncated]
+BenchmarkProcess-32    	     980	   1202921 ns/op	18288.82 MB/s
+--- BENCH: BenchmarkProcess-32
+    soa_test.go:77: Hot columns elem sizes: ts=8B user=8B lat=4B svc=2B
+    soa_test.go:78: Error stream elem sizes: errIdx=4B errPayload=24B
+    soa_test.go:80: Hot columns backing arrays:
+    soa_test.go:81:   TsUnixNanos:   1000000 elems => 8000000 bytes
+    soa_test.go:82:   UserID:        1000000 elems => 8000000 bytes
+    soa_test.go:83:   LatencyMicros: 1000000 elems => 4000000 bytes
+    soa_test.go:84:   ServiceID:     1000000 elems => 2000000 bytes
+    soa_test.go:85:   HOT TOTAL:     22000000 bytes
+    soa_test.go:87: Error stream backing arrays:
+    soa_test.go:88:   errIdx:        1000 elems => 4000 bytes
+	... [output truncated]
+BenchmarkProcess-32    	     970	   1205603 ns/op	18248.13 MB/s
+--- BENCH: BenchmarkProcess-32
+    soa_test.go:77: Hot columns elem sizes: ts=8B user=8B lat=4B svc=2B
+    soa_test.go:78: Error stream elem sizes: errIdx=4B errPayload=24B
+    soa_test.go:80: Hot columns backing arrays:
+    soa_test.go:81:   TsUnixNanos:   1000000 elems => 8000000 bytes
+    soa_test.go:82:   UserID:        1000000 elems => 8000000 bytes
+    soa_test.go:83:   LatencyMicros: 1000000 elems => 4000000 bytes
+    soa_test.go:84:   ServiceID:     1000000 elems => 2000000 bytes
+    soa_test.go:85:   HOT TOTAL:     22000000 bytes
+    soa_test.go:87: Error stream backing arrays:
+    soa_test.go:88:   errIdx:        1000 elems => 4000 bytes
+	... [output truncated]
+BenchmarkProcess-32    	     985	   1211665 ns/op	18156.83 MB/s
+--- BENCH: BenchmarkProcess-32
+    soa_test.go:77: Hot columns elem sizes: ts=8B user=8B lat=4B svc=2B
+    soa_test.go:78: Error stream elem sizes: errIdx=4B errPayload=24B
+    soa_test.go:80: Hot columns backing arrays:
+    soa_test.go:81:   TsUnixNanos:   1000000 elems => 8000000 bytes
+    soa_test.go:82:   UserID:        1000000 elems => 8000000 bytes
+    soa_test.go:83:   LatencyMicros: 1000000 elems => 4000000 bytes
+    soa_test.go:84:   ServiceID:     1000000 elems => 2000000 bytes
+    soa_test.go:85:   HOT TOTAL:     22000000 bytes
+    soa_test.go:87: Error stream backing arrays:
+    soa_test.go:88:   errIdx:        1000 elems => 4000 bytes
+	... [output truncated]
+BenchmarkProcess-32    	     966	   1190221 ns/op	18483.96 MB/s
+--- BENCH: BenchmarkProcess-32
+    soa_test.go:77: Hot columns elem sizes: ts=8B user=8B lat=4B svc=2B
+    soa_test.go:78: Error stream elem sizes: errIdx=4B errPayload=24B
+    soa_test.go:80: Hot columns backing arrays:
+    soa_test.go:81:   TsUnixNanos:   1000000 elems => 8000000 bytes
+    soa_test.go:82:   UserID:        1000000 elems => 8000000 bytes
+    soa_test.go:83:   LatencyMicros: 1000000 elems => 4000000 bytes
+    soa_test.go:84:   ServiceID:     1000000 elems => 2000000 bytes
+    soa_test.go:85:   HOT TOTAL:     22000000 bytes
+    soa_test.go:87: Error stream backing arrays:
+    soa_test.go:88:   errIdx:        1000 elems => 4000 bytes
+	... [output truncated]
+BenchmarkProcess-32    	     982	   1205543 ns/op	18249.04 MB/s
+--- BENCH: BenchmarkProcess-32
+    soa_test.go:77: Hot columns elem sizes: ts=8B user=8B lat=4B svc=2B
+    soa_test.go:78: Error stream elem sizes: errIdx=4B errPayload=24B
+    soa_test.go:80: Hot columns backing arrays:
+    soa_test.go:81:   TsUnixNanos:   1000000 elems => 8000000 bytes
+    soa_test.go:82:   UserID:        1000000 elems => 8000000 bytes
+    soa_test.go:83:   LatencyMicros: 1000000 elems => 4000000 bytes
+    soa_test.go:84:   ServiceID:     1000000 elems => 2000000 bytes
+    soa_test.go:85:   HOT TOTAL:     22000000 bytes
+    soa_test.go:87: Error stream backing arrays:
+    soa_test.go:88:   errIdx:        1000 elems => 4000 bytes
+	... [output truncated]
+BenchmarkProcess-32    	     962	   1203961 ns/op	18273.02 MB/s
+--- BENCH: BenchmarkProcess-32
+    soa_test.go:77: Hot columns elem sizes: ts=8B user=8B lat=4B svc=2B
+    soa_test.go:78: Error stream elem sizes: errIdx=4B errPayload=24B
+    soa_test.go:80: Hot columns backing arrays:
+    soa_test.go:81:   TsUnixNanos:   1000000 elems => 8000000 bytes
+    soa_test.go:82:   UserID:        1000000 elems => 8000000 bytes
+    soa_test.go:83:   LatencyMicros: 1000000 elems => 4000000 bytes
+    soa_test.go:84:   ServiceID:     1000000 elems => 2000000 bytes
+    soa_test.go:85:   HOT TOTAL:     22000000 bytes
+    soa_test.go:87: Error stream backing arrays:
+    soa_test.go:88:   errIdx:        1000 elems => 4000 bytes
+	... [output truncated]
+BenchmarkProcess-32    	     982	   1220397 ns/op	18026.91 MB/s
+--- BENCH: BenchmarkProcess-32
+    soa_test.go:77: Hot columns elem sizes: ts=8B user=8B lat=4B svc=2B
+    soa_test.go:78: Error stream elem sizes: errIdx=4B errPayload=24B
+    soa_test.go:80: Hot columns backing arrays:
+    soa_test.go:81:   TsUnixNanos:   1000000 elems => 8000000 bytes
+    soa_test.go:82:   UserID:        1000000 elems => 8000000 bytes
+    soa_test.go:83:   LatencyMicros: 1000000 elems => 4000000 bytes
+    soa_test.go:84:   ServiceID:     1000000 elems => 2000000 bytes
+    soa_test.go:85:   HOT TOTAL:     22000000 bytes
+    soa_test.go:87: Error stream backing arrays:
+    soa_test.go:88:   errIdx:        1000 elems => 4000 bytes
+	... [output truncated]
+BenchmarkProcess-32    	     972	   1225548 ns/op	17951.15 MB/s
+--- BENCH: BenchmarkProcess-32
+    soa_test.go:77: Hot columns elem sizes: ts=8B user=8B lat=4B svc=2B
+    soa_test.go:78: Error stream elem sizes: errIdx=4B errPayload=24B
+    soa_test.go:80: Hot columns backing arrays:
+    soa_test.go:81:   TsUnixNanos:   1000000 elems => 8000000 bytes
+    soa_test.go:82:   UserID:        1000000 elems => 8000000 bytes
+    soa_test.go:83:   LatencyMicros: 1000000 elems => 4000000 bytes
+    soa_test.go:84:   ServiceID:     1000000 elems => 2000000 bytes
+    soa_test.go:85:   HOT TOTAL:     22000000 bytes
+    soa_test.go:87: Error stream backing arrays:
+    soa_test.go:88:   errIdx:        1000 elems => 4000 bytes
+	... [output truncated]
+PASS
+ok  	github.com/thales-maciel/data-oriented-design/layout/soa	13.157s

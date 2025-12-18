@@ -1,0 +1,136 @@
+goos: linux
+goarch: amd64
+pkg: github.com/thales-maciel/data-oriented-design/layout/oob
+cpu: 13th Gen Intel(R) Core(TM) i9-13900KF
+BenchmarkProcess-32    	     854	   1361581 ns/op	17626.57 MB/s
+--- BENCH: BenchmarkProcess-32
+    oob_test.go:70: HotEvent size:        24 bytes
+    oob_test.go:71: Error index elem:     4 bytes
+    oob_test.go:72: ErrorPayload size:    24 bytes
+    oob_test.go:73: Hot slice:            1000000 elems => 24000000 bytes (backing array)
+    oob_test.go:74: Error index slice:    1000 elems => 4000 bytes (backing array)
+    oob_test.go:75: Error payload slice:  1000 elems => 24000 bytes (backing array)
+    oob_test.go:76: Total backing arrays: 24028000 bytes (hot + errIdx + errPayload structs only)
+    oob_test.go:70: HotEvent size:        24 bytes
+    oob_test.go:71: Error index elem:     4 bytes
+    oob_test.go:72: ErrorPayload size:    24 bytes
+	... [output truncated]
+BenchmarkProcess-32    	     882	   1339871 ns/op	17912.17 MB/s
+--- BENCH: BenchmarkProcess-32
+    oob_test.go:70: HotEvent size:        24 bytes
+    oob_test.go:71: Error index elem:     4 bytes
+    oob_test.go:72: ErrorPayload size:    24 bytes
+    oob_test.go:73: Hot slice:            1000000 elems => 24000000 bytes (backing array)
+    oob_test.go:74: Error index slice:    1000 elems => 4000 bytes (backing array)
+    oob_test.go:75: Error payload slice:  1000 elems => 24000 bytes (backing array)
+    oob_test.go:76: Total backing arrays: 24028000 bytes (hot + errIdx + errPayload structs only)
+    oob_test.go:70: HotEvent size:        24 bytes
+    oob_test.go:71: Error index elem:     4 bytes
+    oob_test.go:72: ErrorPayload size:    24 bytes
+	... [output truncated]
+BenchmarkProcess-32    	     867	   1362865 ns/op	17609.96 MB/s
+--- BENCH: BenchmarkProcess-32
+    oob_test.go:70: HotEvent size:        24 bytes
+    oob_test.go:71: Error index elem:     4 bytes
+    oob_test.go:72: ErrorPayload size:    24 bytes
+    oob_test.go:73: Hot slice:            1000000 elems => 24000000 bytes (backing array)
+    oob_test.go:74: Error index slice:    1000 elems => 4000 bytes (backing array)
+    oob_test.go:75: Error payload slice:  1000 elems => 24000 bytes (backing array)
+    oob_test.go:76: Total backing arrays: 24028000 bytes (hot + errIdx + errPayload structs only)
+    oob_test.go:70: HotEvent size:        24 bytes
+    oob_test.go:71: Error index elem:     4 bytes
+    oob_test.go:72: ErrorPayload size:    24 bytes
+	... [output truncated]
+BenchmarkProcess-32    	     840	   1354366 ns/op	17720.47 MB/s
+--- BENCH: BenchmarkProcess-32
+    oob_test.go:70: HotEvent size:        24 bytes
+    oob_test.go:71: Error index elem:     4 bytes
+    oob_test.go:72: ErrorPayload size:    24 bytes
+    oob_test.go:73: Hot slice:            1000000 elems => 24000000 bytes (backing array)
+    oob_test.go:74: Error index slice:    1000 elems => 4000 bytes (backing array)
+    oob_test.go:75: Error payload slice:  1000 elems => 24000 bytes (backing array)
+    oob_test.go:76: Total backing arrays: 24028000 bytes (hot + errIdx + errPayload structs only)
+    oob_test.go:70: HotEvent size:        24 bytes
+    oob_test.go:71: Error index elem:     4 bytes
+    oob_test.go:72: ErrorPayload size:    24 bytes
+	... [output truncated]
+BenchmarkProcess-32    	     856	   1375584 ns/op	17447.13 MB/s
+--- BENCH: BenchmarkProcess-32
+    oob_test.go:70: HotEvent size:        24 bytes
+    oob_test.go:71: Error index elem:     4 bytes
+    oob_test.go:72: ErrorPayload size:    24 bytes
+    oob_test.go:73: Hot slice:            1000000 elems => 24000000 bytes (backing array)
+    oob_test.go:74: Error index slice:    1000 elems => 4000 bytes (backing array)
+    oob_test.go:75: Error payload slice:  1000 elems => 24000 bytes (backing array)
+    oob_test.go:76: Total backing arrays: 24028000 bytes (hot + errIdx + errPayload structs only)
+    oob_test.go:70: HotEvent size:        24 bytes
+    oob_test.go:71: Error index elem:     4 bytes
+    oob_test.go:72: ErrorPayload size:    24 bytes
+	... [output truncated]
+BenchmarkProcess-32    	     861	   1384106 ns/op	17339.71 MB/s
+--- BENCH: BenchmarkProcess-32
+    oob_test.go:70: HotEvent size:        24 bytes
+    oob_test.go:71: Error index elem:     4 bytes
+    oob_test.go:72: ErrorPayload size:    24 bytes
+    oob_test.go:73: Hot slice:            1000000 elems => 24000000 bytes (backing array)
+    oob_test.go:74: Error index slice:    1000 elems => 4000 bytes (backing array)
+    oob_test.go:75: Error payload slice:  1000 elems => 24000 bytes (backing array)
+    oob_test.go:76: Total backing arrays: 24028000 bytes (hot + errIdx + errPayload structs only)
+    oob_test.go:70: HotEvent size:        24 bytes
+    oob_test.go:71: Error index elem:     4 bytes
+    oob_test.go:72: ErrorPayload size:    24 bytes
+	... [output truncated]
+BenchmarkProcess-32    	     855	   1360207 ns/op	17644.37 MB/s
+--- BENCH: BenchmarkProcess-32
+    oob_test.go:70: HotEvent size:        24 bytes
+    oob_test.go:71: Error index elem:     4 bytes
+    oob_test.go:72: ErrorPayload size:    24 bytes
+    oob_test.go:73: Hot slice:            1000000 elems => 24000000 bytes (backing array)
+    oob_test.go:74: Error index slice:    1000 elems => 4000 bytes (backing array)
+    oob_test.go:75: Error payload slice:  1000 elems => 24000 bytes (backing array)
+    oob_test.go:76: Total backing arrays: 24028000 bytes (hot + errIdx + errPayload structs only)
+    oob_test.go:70: HotEvent size:        24 bytes
+    oob_test.go:71: Error index elem:     4 bytes
+    oob_test.go:72: ErrorPayload size:    24 bytes
+	... [output truncated]
+BenchmarkProcess-32    	     856	   1374130 ns/op	17465.60 MB/s
+--- BENCH: BenchmarkProcess-32
+    oob_test.go:70: HotEvent size:        24 bytes
+    oob_test.go:71: Error index elem:     4 bytes
+    oob_test.go:72: ErrorPayload size:    24 bytes
+    oob_test.go:73: Hot slice:            1000000 elems => 24000000 bytes (backing array)
+    oob_test.go:74: Error index slice:    1000 elems => 4000 bytes (backing array)
+    oob_test.go:75: Error payload slice:  1000 elems => 24000 bytes (backing array)
+    oob_test.go:76: Total backing arrays: 24028000 bytes (hot + errIdx + errPayload structs only)
+    oob_test.go:70: HotEvent size:        24 bytes
+    oob_test.go:71: Error index elem:     4 bytes
+    oob_test.go:72: ErrorPayload size:    24 bytes
+	... [output truncated]
+BenchmarkProcess-32    	     871	   1393203 ns/op	17226.49 MB/s
+--- BENCH: BenchmarkProcess-32
+    oob_test.go:70: HotEvent size:        24 bytes
+    oob_test.go:71: Error index elem:     4 bytes
+    oob_test.go:72: ErrorPayload size:    24 bytes
+    oob_test.go:73: Hot slice:            1000000 elems => 24000000 bytes (backing array)
+    oob_test.go:74: Error index slice:    1000 elems => 4000 bytes (backing array)
+    oob_test.go:75: Error payload slice:  1000 elems => 24000 bytes (backing array)
+    oob_test.go:76: Total backing arrays: 24028000 bytes (hot + errIdx + errPayload structs only)
+    oob_test.go:70: HotEvent size:        24 bytes
+    oob_test.go:71: Error index elem:     4 bytes
+    oob_test.go:72: ErrorPayload size:    24 bytes
+	... [output truncated]
+BenchmarkProcess-32    	     858	   1352913 ns/op	17739.51 MB/s
+--- BENCH: BenchmarkProcess-32
+    oob_test.go:70: HotEvent size:        24 bytes
+    oob_test.go:71: Error index elem:     4 bytes
+    oob_test.go:72: ErrorPayload size:    24 bytes
+    oob_test.go:73: Hot slice:            1000000 elems => 24000000 bytes (backing array)
+    oob_test.go:74: Error index slice:    1000 elems => 4000 bytes (backing array)
+    oob_test.go:75: Error payload slice:  1000 elems => 24000 bytes (backing array)
+    oob_test.go:76: Total backing arrays: 24028000 bytes (hot + errIdx + errPayload structs only)
+    oob_test.go:70: HotEvent size:        24 bytes
+    oob_test.go:71: Error index elem:     4 bytes
+    oob_test.go:72: ErrorPayload size:    24 bytes
+	... [output truncated]
+PASS
+ok  	github.com/thales-maciel/data-oriented-design/layout/oob	13.310s

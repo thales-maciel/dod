@@ -1,0 +1,172 @@
+goos: linux
+goarch: amd64
+pkg: github.com/thales-maciel/data-oriented-design/layout/split
+cpu: 13th Gen Intel(R) Core(TM) i9-13900KF
+BenchmarkProcess
+    split_test.go:72: HotEvent size:    32 bytes
+    split_test.go:73: ColdPayload size:24 bytes
+    split_test.go:74: Hot slice:       1000000 elements => 32000000 bytes (backing array)
+    split_test.go:75: Cold slice:      1000 elements => 24000 bytes (backing array)
+    split_test.go:76: Total backing:   32024000 bytes (hot+cold structs only)
+    split_test.go:72: HotEvent size:    32 bytes
+    split_test.go:73: ColdPayload size:24 bytes
+    split_test.go:74: Hot slice:       1000000 elements => 32000000 bytes (backing array)
+    split_test.go:75: Cold slice:      1000 elements => 24000 bytes (backing array)
+    split_test.go:76: Total backing:   32024000 bytes (hot+cold structs only)
+    split_test.go:72: HotEvent size:    32 bytes
+    split_test.go:73: ColdPayload size:24 bytes
+    split_test.go:74: Hot slice:       1000000 elements => 32000000 bytes (backing array)
+    split_test.go:75: Cold slice:      1000 elements => 24000 bytes (backing array)
+    split_test.go:76: Total backing:   32024000 bytes (hot+cold structs only)
+BenchmarkProcess-32    	     801	   1470773 ns/op	21757.26 MB/s
+    split_test.go:72: HotEvent size:    32 bytes
+    split_test.go:73: ColdPayload size:24 bytes
+    split_test.go:74: Hot slice:       1000000 elements => 32000000 bytes (backing array)
+    split_test.go:75: Cold slice:      1000 elements => 24000 bytes (backing array)
+    split_test.go:76: Total backing:   32024000 bytes (hot+cold structs only)
+    split_test.go:72: HotEvent size:    32 bytes
+    split_test.go:73: ColdPayload size:24 bytes
+    split_test.go:74: Hot slice:       1000000 elements => 32000000 bytes (backing array)
+    split_test.go:75: Cold slice:      1000 elements => 24000 bytes (backing array)
+    split_test.go:76: Total backing:   32024000 bytes (hot+cold structs only)
+    split_test.go:72: HotEvent size:    32 bytes
+    split_test.go:73: ColdPayload size:24 bytes
+    split_test.go:74: Hot slice:       1000000 elements => 32000000 bytes (backing array)
+    split_test.go:75: Cold slice:      1000 elements => 24000 bytes (backing array)
+    split_test.go:76: Total backing:   32024000 bytes (hot+cold structs only)
+    split_test.go:72: HotEvent size:    32 bytes
+    split_test.go:73: ColdPayload size:24 bytes
+    split_test.go:74: Hot slice:       1000000 elements => 32000000 bytes (backing array)
+    split_test.go:75: Cold slice:      1000 elements => 24000 bytes (backing array)
+    split_test.go:76: Total backing:   32024000 bytes (hot+cold structs only)
+BenchmarkProcess-32    	     807	   1503205 ns/op	21287.84 MB/s
+    split_test.go:72: HotEvent size:    32 bytes
+    split_test.go:73: ColdPayload size:24 bytes
+    split_test.go:74: Hot slice:       1000000 elements => 32000000 bytes (backing array)
+    split_test.go:75: Cold slice:      1000 elements => 24000 bytes (backing array)
+    split_test.go:76: Total backing:   32024000 bytes (hot+cold structs only)
+    split_test.go:72: HotEvent size:    32 bytes
+    split_test.go:73: ColdPayload size:24 bytes
+    split_test.go:74: Hot slice:       1000000 elements => 32000000 bytes (backing array)
+    split_test.go:75: Cold slice:      1000 elements => 24000 bytes (backing array)
+    split_test.go:76: Total backing:   32024000 bytes (hot+cold structs only)
+    split_test.go:72: HotEvent size:    32 bytes
+    split_test.go:73: ColdPayload size:24 bytes
+    split_test.go:74: Hot slice:       1000000 elements => 32000000 bytes (backing array)
+    split_test.go:75: Cold slice:      1000 elements => 24000 bytes (backing array)
+    split_test.go:76: Total backing:   32024000 bytes (hot+cold structs only)
+BenchmarkProcess-32    	     776	   1495185 ns/op	21402.03 MB/s
+    split_test.go:72: HotEvent size:    32 bytes
+    split_test.go:73: ColdPayload size:24 bytes
+    split_test.go:74: Hot slice:       1000000 elements => 32000000 bytes (backing array)
+    split_test.go:75: Cold slice:      1000 elements => 24000 bytes (backing array)
+    split_test.go:76: Total backing:   32024000 bytes (hot+cold structs only)
+    split_test.go:72: HotEvent size:    32 bytes
+    split_test.go:73: ColdPayload size:24 bytes
+    split_test.go:74: Hot slice:       1000000 elements => 32000000 bytes (backing array)
+    split_test.go:75: Cold slice:      1000 elements => 24000 bytes (backing array)
+    split_test.go:76: Total backing:   32024000 bytes (hot+cold structs only)
+    split_test.go:72: HotEvent size:    32 bytes
+    split_test.go:73: ColdPayload size:24 bytes
+    split_test.go:74: Hot slice:       1000000 elements => 32000000 bytes (backing array)
+    split_test.go:75: Cold slice:      1000 elements => 24000 bytes (backing array)
+    split_test.go:76: Total backing:   32024000 bytes (hot+cold structs only)
+BenchmarkProcess-32    	     808	   1480388 ns/op	21615.95 MB/s
+    split_test.go:72: HotEvent size:    32 bytes
+    split_test.go:73: ColdPayload size:24 bytes
+    split_test.go:74: Hot slice:       1000000 elements => 32000000 bytes (backing array)
+    split_test.go:75: Cold slice:      1000 elements => 24000 bytes (backing array)
+    split_test.go:76: Total backing:   32024000 bytes (hot+cold structs only)
+    split_test.go:72: HotEvent size:    32 bytes
+    split_test.go:73: ColdPayload size:24 bytes
+    split_test.go:74: Hot slice:       1000000 elements => 32000000 bytes (backing array)
+    split_test.go:75: Cold slice:      1000 elements => 24000 bytes (backing array)
+    split_test.go:76: Total backing:   32024000 bytes (hot+cold structs only)
+    split_test.go:72: HotEvent size:    32 bytes
+    split_test.go:73: ColdPayload size:24 bytes
+    split_test.go:74: Hot slice:       1000000 elements => 32000000 bytes (backing array)
+    split_test.go:75: Cold slice:      1000 elements => 24000 bytes (backing array)
+    split_test.go:76: Total backing:   32024000 bytes (hot+cold structs only)
+BenchmarkProcess-32    	     736	   1484861 ns/op	21550.83 MB/s
+    split_test.go:72: HotEvent size:    32 bytes
+    split_test.go:73: ColdPayload size:24 bytes
+    split_test.go:74: Hot slice:       1000000 elements => 32000000 bytes (backing array)
+    split_test.go:75: Cold slice:      1000 elements => 24000 bytes (backing array)
+    split_test.go:76: Total backing:   32024000 bytes (hot+cold structs only)
+    split_test.go:72: HotEvent size:    32 bytes
+    split_test.go:73: ColdPayload size:24 bytes
+    split_test.go:74: Hot slice:       1000000 elements => 32000000 bytes (backing array)
+    split_test.go:75: Cold slice:      1000 elements => 24000 bytes (backing array)
+    split_test.go:76: Total backing:   32024000 bytes (hot+cold structs only)
+    split_test.go:72: HotEvent size:    32 bytes
+    split_test.go:73: ColdPayload size:24 bytes
+    split_test.go:74: Hot slice:       1000000 elements => 32000000 bytes (backing array)
+    split_test.go:75: Cold slice:      1000 elements => 24000 bytes (backing array)
+    split_test.go:76: Total backing:   32024000 bytes (hot+cold structs only)
+BenchmarkProcess-32    	     811	   1489442 ns/op	21484.55 MB/s
+    split_test.go:72: HotEvent size:    32 bytes
+    split_test.go:73: ColdPayload size:24 bytes
+    split_test.go:74: Hot slice:       1000000 elements => 32000000 bytes (backing array)
+    split_test.go:75: Cold slice:      1000 elements => 24000 bytes (backing array)
+    split_test.go:76: Total backing:   32024000 bytes (hot+cold structs only)
+    split_test.go:72: HotEvent size:    32 bytes
+    split_test.go:73: ColdPayload size:24 bytes
+    split_test.go:74: Hot slice:       1000000 elements => 32000000 bytes (backing array)
+    split_test.go:75: Cold slice:      1000 elements => 24000 bytes (backing array)
+    split_test.go:76: Total backing:   32024000 bytes (hot+cold structs only)
+    split_test.go:72: HotEvent size:    32 bytes
+    split_test.go:73: ColdPayload size:24 bytes
+    split_test.go:74: Hot slice:       1000000 elements => 32000000 bytes (backing array)
+    split_test.go:75: Cold slice:      1000 elements => 24000 bytes (backing array)
+    split_test.go:76: Total backing:   32024000 bytes (hot+cold structs only)
+BenchmarkProcess-32    	     783	   1483632 ns/op	21568.69 MB/s
+    split_test.go:72: HotEvent size:    32 bytes
+    split_test.go:73: ColdPayload size:24 bytes
+    split_test.go:74: Hot slice:       1000000 elements => 32000000 bytes (backing array)
+    split_test.go:75: Cold slice:      1000 elements => 24000 bytes (backing array)
+    split_test.go:76: Total backing:   32024000 bytes (hot+cold structs only)
+    split_test.go:72: HotEvent size:    32 bytes
+    split_test.go:73: ColdPayload size:24 bytes
+    split_test.go:74: Hot slice:       1000000 elements => 32000000 bytes (backing array)
+    split_test.go:75: Cold slice:      1000 elements => 24000 bytes (backing array)
+    split_test.go:76: Total backing:   32024000 bytes (hot+cold structs only)
+    split_test.go:72: HotEvent size:    32 bytes
+    split_test.go:73: ColdPayload size:24 bytes
+    split_test.go:74: Hot slice:       1000000 elements => 32000000 bytes (backing array)
+    split_test.go:75: Cold slice:      1000 elements => 24000 bytes (backing array)
+    split_test.go:76: Total backing:   32024000 bytes (hot+cold structs only)
+BenchmarkProcess-32    	     728	   1558981 ns/op	20526.23 MB/s
+    split_test.go:72: HotEvent size:    32 bytes
+    split_test.go:73: ColdPayload size:24 bytes
+    split_test.go:74: Hot slice:       1000000 elements => 32000000 bytes (backing array)
+    split_test.go:75: Cold slice:      1000 elements => 24000 bytes (backing array)
+    split_test.go:76: Total backing:   32024000 bytes (hot+cold structs only)
+    split_test.go:72: HotEvent size:    32 bytes
+    split_test.go:73: ColdPayload size:24 bytes
+    split_test.go:74: Hot slice:       1000000 elements => 32000000 bytes (backing array)
+    split_test.go:75: Cold slice:      1000 elements => 24000 bytes (backing array)
+    split_test.go:76: Total backing:   32024000 bytes (hot+cold structs only)
+    split_test.go:72: HotEvent size:    32 bytes
+    split_test.go:73: ColdPayload size:24 bytes
+    split_test.go:74: Hot slice:       1000000 elements => 32000000 bytes (backing array)
+    split_test.go:75: Cold slice:      1000 elements => 24000 bytes (backing array)
+    split_test.go:76: Total backing:   32024000 bytes (hot+cold structs only)
+BenchmarkProcess-32    	     804	   1500424 ns/op	21327.31 MB/s
+    split_test.go:72: HotEvent size:    32 bytes
+    split_test.go:73: ColdPayload size:24 bytes
+    split_test.go:74: Hot slice:       1000000 elements => 32000000 bytes (backing array)
+    split_test.go:75: Cold slice:      1000 elements => 24000 bytes (backing array)
+    split_test.go:76: Total backing:   32024000 bytes (hot+cold structs only)
+    split_test.go:72: HotEvent size:    32 bytes
+    split_test.go:73: ColdPayload size:24 bytes
+    split_test.go:74: Hot slice:       1000000 elements => 32000000 bytes (backing array)
+    split_test.go:75: Cold slice:      1000 elements => 24000 bytes (backing array)
+    split_test.go:76: Total backing:   32024000 bytes (hot+cold structs only)
+    split_test.go:72: HotEvent size:    32 bytes
+    split_test.go:73: ColdPayload size:24 bytes
+    split_test.go:74: Hot slice:       1000000 elements => 32000000 bytes (backing array)
+    split_test.go:75: Cold slice:      1000 elements => 24000 bytes (backing array)
+    split_test.go:76: Total backing:   32024000 bytes (hot+cold structs only)
+BenchmarkProcess-32    	     817	   1480102 ns/op	21620.13 MB/s
+PASS
+ok  	github.com/thales-maciel/data-oriented-design/layout/split	14.597s

@@ -1,0 +1,110 @@
+goos: linux
+goarch: amd64
+pkg: github.com/thales-maciel/data-oriented-design/layout/base
+cpu: 13th Gen Intel(R) Core(TM) i9-13900KF
+BenchmarkProcess
+    base_test.go:69: Struct size: 48 bytes
+    base_test.go:70: Elements   : 1000000 elements
+    base_test.go:71: Input size : 48000000 bytes
+    base_test.go:69: Struct size: 48 bytes
+    base_test.go:70: Elements   : 1000000 elements
+    base_test.go:71: Input size : 48000000 bytes
+    base_test.go:69: Struct size: 48 bytes
+    base_test.go:70: Elements   : 1000000 elements
+    base_test.go:71: Input size : 48000000 bytes
+BenchmarkProcess-32    	     496	   2620491 ns/op	18317.18 MB/s
+    base_test.go:69: Struct size: 48 bytes
+    base_test.go:70: Elements   : 1000000 elements
+    base_test.go:71: Input size : 48000000 bytes
+    base_test.go:69: Struct size: 48 bytes
+    base_test.go:70: Elements   : 1000000 elements
+    base_test.go:71: Input size : 48000000 bytes
+    base_test.go:69: Struct size: 48 bytes
+    base_test.go:70: Elements   : 1000000 elements
+    base_test.go:71: Input size : 48000000 bytes
+BenchmarkProcess-32    	     453	   2452523 ns/op	19571.68 MB/s
+    base_test.go:69: Struct size: 48 bytes
+    base_test.go:70: Elements   : 1000000 elements
+    base_test.go:71: Input size : 48000000 bytes
+    base_test.go:69: Struct size: 48 bytes
+    base_test.go:70: Elements   : 1000000 elements
+    base_test.go:71: Input size : 48000000 bytes
+    base_test.go:69: Struct size: 48 bytes
+    base_test.go:70: Elements   : 1000000 elements
+    base_test.go:71: Input size : 48000000 bytes
+BenchmarkProcess-32    	     482	   2540066 ns/op	18897.15 MB/s
+    base_test.go:69: Struct size: 48 bytes
+    base_test.go:70: Elements   : 1000000 elements
+    base_test.go:71: Input size : 48000000 bytes
+    base_test.go:69: Struct size: 48 bytes
+    base_test.go:70: Elements   : 1000000 elements
+    base_test.go:71: Input size : 48000000 bytes
+    base_test.go:69: Struct size: 48 bytes
+    base_test.go:70: Elements   : 1000000 elements
+    base_test.go:71: Input size : 48000000 bytes
+BenchmarkProcess-32    	     488	   2385966 ns/op	20117.64 MB/s
+    base_test.go:69: Struct size: 48 bytes
+    base_test.go:70: Elements   : 1000000 elements
+    base_test.go:71: Input size : 48000000 bytes
+    base_test.go:69: Struct size: 48 bytes
+    base_test.go:70: Elements   : 1000000 elements
+    base_test.go:71: Input size : 48000000 bytes
+    base_test.go:69: Struct size: 48 bytes
+    base_test.go:70: Elements   : 1000000 elements
+    base_test.go:71: Input size : 48000000 bytes
+BenchmarkProcess-32    	     498	   2433232 ns/op	19726.85 MB/s
+    base_test.go:69: Struct size: 48 bytes
+    base_test.go:70: Elements   : 1000000 elements
+    base_test.go:71: Input size : 48000000 bytes
+    base_test.go:69: Struct size: 48 bytes
+    base_test.go:70: Elements   : 1000000 elements
+    base_test.go:71: Input size : 48000000 bytes
+    base_test.go:69: Struct size: 48 bytes
+    base_test.go:70: Elements   : 1000000 elements
+    base_test.go:71: Input size : 48000000 bytes
+BenchmarkProcess-32    	     496	   2424767 ns/op	19795.71 MB/s
+    base_test.go:69: Struct size: 48 bytes
+    base_test.go:70: Elements   : 1000000 elements
+    base_test.go:71: Input size : 48000000 bytes
+    base_test.go:69: Struct size: 48 bytes
+    base_test.go:70: Elements   : 1000000 elements
+    base_test.go:71: Input size : 48000000 bytes
+    base_test.go:69: Struct size: 48 bytes
+    base_test.go:70: Elements   : 1000000 elements
+    base_test.go:71: Input size : 48000000 bytes
+BenchmarkProcess-32    	     472	   2376059 ns/op	20201.52 MB/s
+    base_test.go:69: Struct size: 48 bytes
+    base_test.go:70: Elements   : 1000000 elements
+    base_test.go:71: Input size : 48000000 bytes
+    base_test.go:69: Struct size: 48 bytes
+    base_test.go:70: Elements   : 1000000 elements
+    base_test.go:71: Input size : 48000000 bytes
+    base_test.go:69: Struct size: 48 bytes
+    base_test.go:70: Elements   : 1000000 elements
+    base_test.go:71: Input size : 48000000 bytes
+    base_test.go:69: Struct size: 48 bytes
+    base_test.go:70: Elements   : 1000000 elements
+    base_test.go:71: Input size : 48000000 bytes
+BenchmarkProcess-32    	     492	   2437452 ns/op	19692.70 MB/s
+    base_test.go:69: Struct size: 48 bytes
+    base_test.go:70: Elements   : 1000000 elements
+    base_test.go:71: Input size : 48000000 bytes
+    base_test.go:69: Struct size: 48 bytes
+    base_test.go:70: Elements   : 1000000 elements
+    base_test.go:71: Input size : 48000000 bytes
+    base_test.go:69: Struct size: 48 bytes
+    base_test.go:70: Elements   : 1000000 elements
+    base_test.go:71: Input size : 48000000 bytes
+BenchmarkProcess-32    	     489	   2386782 ns/op	20110.76 MB/s
+    base_test.go:69: Struct size: 48 bytes
+    base_test.go:70: Elements   : 1000000 elements
+    base_test.go:71: Input size : 48000000 bytes
+    base_test.go:69: Struct size: 48 bytes
+    base_test.go:70: Elements   : 1000000 elements
+    base_test.go:71: Input size : 48000000 bytes
+    base_test.go:69: Struct size: 48 bytes
+    base_test.go:70: Elements   : 1000000 elements
+    base_test.go:71: Input size : 48000000 bytes
+BenchmarkProcess-32    	     496	   2476164 ns/op	19384.82 MB/s
+PASS
+ok  	github.com/thales-maciel/data-oriented-design/layout/base	15.822s
